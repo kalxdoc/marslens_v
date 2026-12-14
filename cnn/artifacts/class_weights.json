@@ -1,0 +1,42 @@
+{
+  "0": {
+    "class_name": "other",
+    "weight": 0.15948,
+    "train_count": 40019
+  },
+  "1": {
+    "class_name": "crater",
+    "weight": 1.47294,
+    "train_count": 4333
+  },
+  "2": {
+    "class_name": "dark dune",
+    "weight": 9.910326,
+    "train_count": 644
+  },
+  "3": {
+    "class_name": "slope streak",
+    "weight": 6.804104,
+    "train_count": 938
+  },
+  "4": {
+    "class_name": "bright dune",
+    "weight": 4.088565,
+    "train_count": 1561
+  },
+  "5": {
+    "class_name": "impact ejecta",
+    "weight": 11.840909,
+    "train_count": 539
+  },
+  "6": {
+    "class_name": "swiss cheese",
+    "weight": 3.327555,
+    "train_count": 1918
+  },
+  "7": {
+    "class_name": "spider",
+    "weight": 5.77057,
+    "train_count": 1106
+  }
+}

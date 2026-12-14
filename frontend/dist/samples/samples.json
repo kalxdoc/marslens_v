@@ -1,0 +1,436 @@
+{
+  "samples": [
+    {
+      "id": "hirise_test_00",
+      "filename": "sample_00.jpg",
+      "source_filename": "ESP_017001_1805_RED-0137.jpg",
+      "path": "/samples/sample_00.jpg",
+      "true_label": "other",
+      "true_id": 0,
+      "probs": [
+        0.830456,
+        0.013808,
+        0.007649,
+        0.108907,
+        0.001926,
+        0.025105,
+        0.004216,
+        0.007933
+      ]
+    },
+    {
+      "id": "hirise_test_01",
+      "filename": "sample_01.jpg",
+      "source_filename": "ESP_016659_1710_RED-0088.jpg",
+      "path": "/samples/sample_01.jpg",
+      "true_label": "other",
+      "true_id": 0,
+      "probs": [
+        0.941864,
+        0.017353,
+        0.003836,
+        0.0157,
+        0.000902,
+        0.010625,
+        0.00223,
+        0.00749
+      ]
+    },
+    {
+      "id": "hirise_test_02",
+      "filename": "sample_02.jpg",
+      "source_filename": "ESP_012687_1930_RED-0134.jpg",
+      "path": "/samples/sample_02.jpg",
+      "true_label": "other",
+      "true_id": 0,
+      "probs": [
+        0.003667,
+        0.000332,
+        0.994611,
+        0.000432,
+        0.000522,
+        7.7e-05,
+        0.00029,
+        6.8e-05
+      ]
+    },
+    {
+      "id": "hirise_test_03",
+      "filename": "sample_03.jpg",
+      "source_filename": "PSP_008965_1510_RED-0800.jpg",
+      "path": "/samples/sample_03.jpg",
+      "true_label": "crater",
+      "true_id": 1,
+      "probs": [
+        0.002276,
+        0.997551,
+        3e-06,
+        1e-06,
+        8.9e-05,
+        7e-05,
+        1e-05,
+        0.0
+      ]
+    },
+    {
+      "id": "hirise_test_04",
+      "filename": "sample_04.jpg",
+      "source_filename": "PSP_007489_1965_RED-0018.jpg",
+      "path": "/samples/sample_04.jpg",
+      "true_label": "crater",
+      "true_id": 1,
+      "probs": [
+        0.047311,
+        0.945998,
+        0.000501,
+        0.000181,
+        0.00245,
+        0.002658,
+        0.000791,
+        0.000111
+      ]
+    },
+    {
+      "id": "hirise_test_05",
+      "filename": "sample_05.jpg",
+      "source_filename": "ESP_016659_1710_RED-0003.jpg",
+      "path": "/samples/sample_05.jpg",
+      "true_label": "crater",
+      "true_id": 1,
+      "probs": [
+        0.563374,
+        0.037903,
+        0.009416,
+        0.03284,
+        0.002631,
+        0.341321,
+        0.004756,
+        0.007761
+      ]
+    },
+    {
+      "id": "hirise_test_06",
+      "filename": "sample_06.jpg",
+      "source_filename": "ESP_018720_2655_RED-0132.jpg",
+      "path": "/samples/sample_06.jpg",
+      "true_label": "dark dune",
+      "true_id": 2,
+      "probs": [
+        0.000951,
+        5.7e-05,
+        0.998722,
+        8.2e-05,
+        0.000114,
+        1e-05,
+        5.5e-05,
+        9e-06
+      ]
+    },
+    {
+      "id": "hirise_test_07",
+      "filename": "sample_07.jpg",
+      "source_filename": "ESP_018720_2655_RED-0066.jpg",
+      "path": "/samples/sample_07.jpg",
+      "true_label": "dark dune",
+      "true_id": 2,
+      "probs": [
+        0.00153,
+        0.000107,
+        0.99789,
+        0.000142,
+        0.000195,
+        2.1e-05,
+        9.6e-05,
+        1.8e-05
+      ]
+    },
+    {
+      "id": "hirise_test_08",
+      "filename": "sample_08.jpg",
+      "source_filename": "ESP_018720_2655_RED-0108.jpg",
+      "path": "/samples/sample_08.jpg",
+      "true_label": "dark dune",
+      "true_id": 2,
+      "probs": [
+        0.393285,
+        0.019522,
+        0.26152,
+        0.229107,
+        0.012719,
+        0.045949,
+        0.026452,
+        0.011446
+      ]
+    },
+    {
+      "id": "hirise_test_09",
+      "filename": "sample_09.jpg",
+      "source_filename": "ESP_012687_1930_RED-0070.jpg",
+      "path": "/samples/sample_09.jpg",
+      "true_label": "slope streak",
+      "true_id": 3,
+      "probs": [
+        0.198383,
+        0.002405,
+        0.004285,
+        0.761353,
+        0.00097,
+        0.0241,
+        0.003613,
+        0.004891
+      ]
+    },
+    {
+      "id": "hirise_test_10",
+      "filename": "sample_10.jpg",
+      "source_filename": "ESP_012687_1930_RED-0079.jpg",
+      "path": "/samples/sample_10.jpg",
+      "true_label": "slope streak",
+      "true_id": 3,
+      "probs": [
+        0.155043,
+        0.001618,
+        0.018781,
+        0.803772,
+        0.001336,
+        0.010148,
+        0.005133,
+        0.004169
+      ]
+    },
+    {
+      "id": "hirise_test_11",
+      "filename": "sample_11.jpg",
+      "source_filename": "ESP_020421_1810_RED-0115.jpg",
+      "path": "/samples/sample_11.jpg",
+      "true_label": "slope streak",
+      "true_id": 3,
+      "probs": [
+        0.084678,
+        0.012025,
+        0.001871,
+        0.009393,
+        0.000326,
+        0.888091,
+        0.001148,
+        0.002468
+      ]
+    },
+    {
+      "id": "hirise_test_12",
+      "filename": "sample_12.jpg",
+      "source_filename": "ESP_016613_2570_RED-0026.jpg",
+      "path": "/samples/sample_12.jpg",
+      "true_label": "bright dune",
+      "true_id": 4,
+      "probs": [
+        0.000606,
+        0.000756,
+        0.000342,
+        0.000146,
+        0.997463,
+        0.000161,
+        0.000249,
+        0.000276
+      ]
+    },
+    {
+      "id": "hirise_test_13",
+      "filename": "sample_13.jpg",
+      "source_filename": "ESP_016613_2570_RED-0043.jpg",
+      "path": "/samples/sample_13.jpg",
+      "true_label": "bright dune",
+      "true_id": 4,
+      "probs": [
+        4.9e-05,
+        7.4e-05,
+        2.8e-05,
+        1.3e-05,
+        0.999779,
+        9e-06,
+        2.6e-05,
+        2.3e-05
+      ]
+    },
+    {
+      "id": "hirise_test_14",
+      "filename": "sample_14.jpg",
+      "source_filename": "ESP_016613_2570_RED-0046.jpg",
+      "path": "/samples/sample_14.jpg",
+      "true_label": "bright dune",
+      "true_id": 4,
+      "probs": [
+        0.0017,
+        0.00188,
+        0.000886,
+        0.000429,
+        0.993079,
+        0.000524,
+        0.000663,
+        0.00084
+      ]
+    },
+    {
+      "id": "hirise_test_15",
+      "filename": "sample_15.jpg",
+      "source_filename": "ESP_013161_1715_RED-0065.jpg",
+      "path": "/samples/sample_15.jpg",
+      "true_label": "impact ejecta",
+      "true_id": 5,
+      "probs": [
+        3e-06,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.999997,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "hirise_test_16",
+      "filename": "sample_16.jpg",
+      "source_filename": "ESP_013799_1755_RED-0028.jpg",
+      "path": "/samples/sample_16.jpg",
+      "true_label": "impact ejecta",
+      "true_id": 5,
+      "probs": [
+        0.001423,
+        0.000195,
+        3e-06,
+        3e-06,
+        0.0,
+        0.998355,
+        0.0,
+        2e-05
+      ]
+    },
+    {
+      "id": "hirise_test_17",
+      "filename": "sample_17.jpg",
+      "source_filename": "ESP_013161_1715_RED-0081.jpg",
+      "path": "/samples/sample_17.jpg",
+      "true_label": "impact ejecta",
+      "true_id": 5,
+      "probs": [
+        0.36049,
+        0.009656,
+        0.006323,
+        0.386404,
+        0.00233,
+        0.216392,
+        0.004177,
+        0.014228
+      ]
+    },
+    {
+      "id": "hirise_test_18",
+      "filename": "sample_18.jpg",
+      "source_filename": "PSP_004673_0935_RED-0099.jpg",
+      "path": "/samples/sample_18.jpg",
+      "true_label": "swiss cheese",
+      "true_id": 6,
+      "probs": [
+        5.5e-05,
+        1.3e-05,
+        1.3e-05,
+        1e-06,
+        5e-06,
+        2e-06,
+        0.999894,
+        1.7e-05
+      ]
+    },
+    {
+      "id": "hirise_test_19",
+      "filename": "sample_19.jpg",
+      "source_filename": "PSP_004673_0935_RED-0062.jpg",
+      "path": "/samples/sample_19.jpg",
+      "true_label": "swiss cheese",
+      "true_id": 6,
+      "probs": [
+        5e-06,
+        1e-06,
+        1e-06,
+        0.0,
+        0.0,
+        0.0,
+        0.999992,
+        1e-06
+      ]
+    },
+    {
+      "id": "hirise_test_20",
+      "filename": "sample_20.jpg",
+      "source_filename": "PSP_004673_0935_RED-0014.jpg",
+      "path": "/samples/sample_20.jpg",
+      "true_label": "swiss cheese",
+      "true_id": 6,
+      "probs": [
+        2.1e-05,
+        4e-06,
+        5e-06,
+        0.0,
+        2e-06,
+        0.0,
+        0.999961,
+        6e-06
+      ]
+    },
+    {
+      "id": "hirise_test_21",
+      "filename": "sample_21.jpg",
+      "source_filename": "PSP_003470_0930_RED-0148.jpg",
+      "path": "/samples/sample_21.jpg",
+      "true_label": "spider",
+      "true_id": 7,
+      "probs": [
+        0.04652,
+        0.000336,
+        0.001199,
+        0.002385,
+        0.000231,
+        0.00519,
+        0.001024,
+        0.943115
+      ]
+    },
+    {
+      "id": "hirise_test_22",
+      "filename": "sample_22.jpg",
+      "source_filename": "PSP_003470_0930_RED-0017.jpg",
+      "path": "/samples/sample_22.jpg",
+      "true_label": "spider",
+      "true_id": 7,
+      "probs": [
+        0.140033,
+        0.020945,
+        0.00324,
+        0.008796,
+        0.001469,
+        0.817804,
+        0.001889,
+        0.005825
+      ]
+    },
+    {
+      "id": "hirise_test_23",
+      "filename": "sample_23.jpg",
+      "source_filename": "PSP_003470_0930_RED-0070.jpg",
+      "path": "/samples/sample_23.jpg",
+      "true_label": "spider",
+      "true_id": 7,
+      "probs": [
+        0.895707,
+        0.009293,
+        0.002648,
+        0.009996,
+        0.00107,
+        0.012275,
+        0.003261,
+        0.065749
+      ]
+    }
+  ]
+}

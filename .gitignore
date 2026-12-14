@@ -1,0 +1,7 @@
+data/
+.venv/
+cnn/artifacts/checkpoints/
+cnn/artifacts/*.pt
+__pycache__/
+.ipynb_checkpoints/
+node_modules/

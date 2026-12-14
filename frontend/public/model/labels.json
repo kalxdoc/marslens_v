@@ -1,0 +1,56 @@
+{
+  "classes": [
+    {
+      "id": 0,
+      "name": "other",
+      "description": "General Martian regolith, plains, bedrock, or mixed terrain without a dominant named landmark."
+    },
+    {
+      "id": 1,
+      "name": "crater",
+      "description": "Circular impact depression with a raised rim and shadowed interior bowl."
+    },
+    {
+      "id": 2,
+      "name": "dark dune",
+      "description": "Low-albedo basaltic sand dune fields with sharp slip faces and wind-sculpted crests."
+    },
+    {
+      "id": 3,
+      "name": "slope streak",
+      "description": "Narrow, dark avalanche-like streaks formed by dry dust sliding down steep slopes."
+    },
+    {
+      "id": 4,
+      "name": "bright dune",
+      "description": "High-albedo transverse aeolian ridges and dust-mantled dune crests."
+    },
+    {
+      "id": 5,
+      "name": "impact ejecta",
+      "description": "Radial blanket of excavated debris and secondary rays surrounding a fresh impact crater."
+    },
+    {
+      "id": 6,
+      "name": "swiss cheese",
+      "description": "Flat-floored, steep-walled pits eroded into the south polar residual CO2 ice cap."
+    },
+    {
+      "id": 7,
+      "name": "spider",
+      "description": "Radial branching troughs (araneiform terrain) carved by seasonal CO2 gas jets."
+    }
+  ],
+  "input_size": 224,
+  "mean": [
+    0.5,
+    0.5,
+    0.5
+  ],
+  "std": [
+    0.5,
+    0.5,
+    0.5
+  ],
+  "mode": "multiclass"
+}

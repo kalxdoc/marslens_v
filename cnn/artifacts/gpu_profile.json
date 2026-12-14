@@ -1,0 +1,44 @@
+{
+  "generated_at": "2026-12-14T05:11:03.321359+00:00",
+  "gpu": {
+    "name": "NVIDIA GeForce RTX 5060 Ti",
+    "total_vram_gb": 15.9,
+    "compute_capability": "12.0",
+    "multi_processor_count": 36
+  },
+  "torch_version": "2.11.0+cu128",
+  "amp_dtype": "float16",
+  "vram_headroom_fraction": 0.15,
+  "recommended_batch_size": 256,
+  "recommended_throughput_img_per_sec": 1057.86,
+  "benchmarks": [
+    {
+      "batch_size": 32,
+      "steps": 20,
+      "elapsed_sec": 0.7325,
+      "images_per_sec": 873.68,
+      "peak_vram_gb": 1.295
+    },
+    {
+      "batch_size": 64,
+      "steps": 20,
+      "elapsed_sec": 1.1324,
+      "images_per_sec": 1130.38,
+      "peak_vram_gb": 2.54
+    },
+    {
+      "batch_size": 128,
+      "steps": 20,
+      "elapsed_sec": 2.3083,
+      "images_per_sec": 1109.05,
+      "peak_vram_gb": 4.835
+    },
+    {
+      "batch_size": 256,
+      "steps": 20,
+      "elapsed_sec": 4.84,
+      "images_per_sec": 1057.86,
+      "peak_vram_gb": 9.607
+    }
+  ]
+}
